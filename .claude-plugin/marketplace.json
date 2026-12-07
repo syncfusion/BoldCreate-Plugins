@@ -28,59 +28,9 @@
       "description": "Search AWS documentation, API references, and regional availability."
     },
     {
-      "name": "boldagent-support",
-      "source": "./plugins/boldagent-support",
-      "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on Bold Agent Support."
-    },
-    {
-      "name": "boldbi-community-license",
-      "source": "./plugins/boldbi-community-license",
-      "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on Bold BI Community License."
-    },
-    {
-      "name": "boldbi-support",
-      "source": "./plugins/boldbi-support",
-      "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on Bold BI Support."
-    },
-    {
-      "name": "boldcreate-support",
-      "source": "./plugins/boldcreate-support",
-      "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on BoldCreate Support."
-    },
-    {
-      "name": "bolddesk-startup",
-      "source": "./plugins/bolddesk-startup",
-      "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on BoldDesk Startup."
-    },
-    {
-      "name": "bolddesk-support",
-      "source": "./plugins/bolddesk-support",
-      "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on BoldDesk Support."
-    },
-    {
-      "name": "bolddocserver-support",
-      "source": "./plugins/bolddocserver-support",
-      "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on Bold Document Server Support."
-    },
-    {
-      "name": "boldreports-community-license",
-      "source": "./plugins/boldreports-community-license",
-      "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on Bold Reports Community License."
-    },
-    {
-      "name": "boldreports-support",
-      "source": "./plugins/boldreports-support",
-      "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on Bold Reports Support."
-    },
-    {
-      "name": "boldsalescrm-support",
-      "source": "./plugins/boldsalescrm-support",
-      "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on Bold Sales CRM Support."
-    },
-    {
-      "name": "boldsign-support",
-      "source": "./plugins/boldsign-support",
-      "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on BoldSign Support."
+      "name": "bolddesk",
+      "source": "./third_party/bolddesk",
+      "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base in BoldDesk."
     },
     {
       "name": "clickhouse",
@@ -93,11 +43,6 @@
       "description": "Connect agents to Close CRM to research leads, review pipeline and activity, prepare follow-ups, and create or update CRM records."
     },
     {
-      "name": "contentscheduler-support",
-      "source": "./plugins/contentscheduler-support",
-      "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on Syncfusion Content Scheduler Support."
-    },
-    {
       "name": "context7",
       "source": "./third_party/context7",
       "description": "Pull up-to-date, version-specific library docs and code examples into the prompt."
@@ -106,11 +51,6 @@
       "name": "deepwiki",
       "source": "./third_party/deepwiki",
       "description": "Ask questions about any public GitHub repository and read its generated wiki."
-    },
-    {
-      "name": "devtutorials-support",
-      "source": "./plugins/devtutorials-support",
-      "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on Dev Tutorials Support."
     },
     {
       "name": "exa",
@@ -288,11 +228,6 @@
       "description": "Give an on-call engineer an evidence-based first read of an alert: impact, timeline, ranked causes with the evidence for each, and what to check next."
     },
     {
-      "name": "internalsupport",
-      "source": "./plugins/internalsupport",
-      "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on Syncfusion Internal Support."
-    },
-    {
       "name": "linear",
       "source": "./third_party/linear",
       "description": "Find, create, and update Linear issues, projects, and cycles."
@@ -336,11 +271,6 @@
       "name": "pr-fixer",
       "source": "./plugins/pr-fixer",
       "description": "Fix an existing pull request: answer clear review comments, repair failing CI and resolve simple merge conflicts, and ask when intent is unclear. Never merges."
-    },
-    {
-      "name": "rdusupport",
-      "source": "./plugins/rdusupport",
-      "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on Syncfusion RDU Support."
     },
     {
       "name": "roboflow",
@@ -388,16 +318,6 @@
       "description": "Skills for building Blazor apps with Syncfusion Blazor components: data grid, charts, scheduler, editors, navigation and more, with setup, APIs, theming and examples."
     },
     {
-      "name": "syncfusion-blazor-toolkit-support",
-      "source": "./plugins/syncfusion-blazor-toolkit-support",
-      "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on Syncfusion Blazor Toolkit Support."
-    },
-    {
-      "name": "syncfusion-community-license",
-      "source": "./plugins/syncfusion-community-license",
-      "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on Syncfusion Community License."
-    },
-    {
       "name": "syncfusion-document-sdk",
       "source": "./syncfusion/sdk-skills/document-sdk",
       "description": "Skills for creating, editing and converting PDF, Word, Excel and PowerPoint files with the Syncfusion Document SDK in .NET, JavaScript, Flutter and Java."
@@ -418,16 +338,6 @@
       "description": "Skills for building JavaScript and TypeScript apps with Syncfusion Essential JS 2 controls: data grid, charts, scheduler, editors, navigation and more, with setup, APIs, theming and examples."
     },
     {
-      "name": "syncfusion-legal",
-      "source": "./plugins/syncfusion-legal",
-      "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on Syncfusion Legal."
-    },
-    {
-      "name": "syncfusion-legal-forms",
-      "source": "./plugins/syncfusion-legal-forms",
-      "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on Syncfusion Legal Forms."
-    },
-    {
       "name": "syncfusion-maui",
       "source": "./syncfusion/component-skills/maui",
       "description": "Skills for building .NET MAUI apps with Syncfusion .NET MAUI controls: data grid, charts, scheduler, inputs, navigation and more, with setup, APIs, theming and examples."
@@ -436,16 +346,6 @@
       "name": "syncfusion-maui-toolkit",
       "source": "./syncfusion/component-skills/maui-toolkit",
       "description": "Skills for building .NET MAUI apps with the free, open-source Syncfusion Toolkit for .NET MAUI: charts, buttons, cards, calendar, navigation and more, with setup, APIs, theming and examples."
-    },
-    {
-      "name": "syncfusion-maui-toolkit-support",
-      "source": "./plugins/syncfusion-maui-toolkit-support",
-      "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on Syncfusion MAUI Toolkit Support."
-    },
-    {
-      "name": "syncfusion-onboarding",
-      "source": "./plugins/syncfusion-onboarding",
-      "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on Syncfusion Onboarding."
     },
     {
       "name": "syncfusion-pdf-viewer-sdk",
@@ -461,16 +361,6 @@
       "name": "syncfusion-spreadsheet-editor-sdk",
       "source": "./syncfusion/sdk-skills/spreadsheet-editor-sdk",
       "description": "Skills for adding the Syncfusion Spreadsheet Editor to web and desktop apps: opening, editing, formulas, formatting and saving Excel files on each supported platform."
-    },
-    {
-      "name": "syncfusion-support",
-      "source": "./plugins/syncfusion-support",
-      "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on Syncfusion Support."
-    },
-    {
-      "name": "syncfusion-ux-support",
-      "source": "./plugins/syncfusion-ux-support",
-      "description": "Create, update and route support tickets, reply to conversations, log work, and search the Knowledge Base on Syncfusion User Experience Support."
     },
     {
       "name": "syncfusion-vue",
