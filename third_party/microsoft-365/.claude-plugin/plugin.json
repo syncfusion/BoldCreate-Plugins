@@ -1,0 +1,23 @@
+{
+  "name": "microsoft-365",
+  "displayName": "Microsoft 365",
+  "version": "0.8.0",
+  "description": "Work with mail, calendar, files and Teams content through Microsoft Work IQ.",
+  "author": {
+    "name": "Syncfusion"
+  },
+  "homepage": "https://docs.arcade.dev/en/operate/governance/remote-mcp-servers/microsoft-work-iq",
+  "repository": "https://github.com/syncfusion/BoldCreate-Plugins",
+  "license": "MIT",
+  "keywords": [
+    "microsoft-365",
+    "mcp"
+  ],
+  "icon": "./assets/logo.png",
+  "mcpServers": {
+    "microsoft-365": {
+      "type": "http",
+      "url": "https://workiq.svc.cloud.microsoft/mcp"
+    }
+  }
+}

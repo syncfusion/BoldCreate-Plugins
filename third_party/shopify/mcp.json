@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "shopify": {
+      "type": "http",
+      "url": "https://${SHOPIFY_STORE_DOMAIN}/api/ucp/mcp"
+    }
+  }
+}

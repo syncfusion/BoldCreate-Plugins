@@ -1,0 +1,33 @@
+{
+  "name": "outlook-mail",
+  "displayName": "Outlook Mail",
+  "version": "0.8.0",
+  "description": "Search, read and send Outlook email.",
+  "author": {
+    "name": "Syncfusion"
+  },
+  "homepage": "https://github.com/microsoft/mcp",
+  "repository": "https://github.com/syncfusion/BoldCreate-Plugins",
+  "license": "MIT",
+  "keywords": [
+    "outlook-mail",
+    "microsoft 365",
+    "mcp"
+  ],
+  "icon": "./assets/logo.svg",
+  "userConfig": {
+    "MICROSOFT_TENANT_ID": {
+      "type": "string",
+      "title": "Microsoft Entra tenant ID",
+      "description": "Microsoft Entra tenant ID.",
+      "required": true,
+      "sensitive": false
+    }
+  },
+  "mcpServers": {
+    "outlook-mail": {
+      "type": "http",
+      "url": "https://agent365.svc.cloud.microsoft/agents/tenants/${user_config.MICROSOFT_TENANT_ID}/servers/mcp_MailTools"
+    }
+  }
+}

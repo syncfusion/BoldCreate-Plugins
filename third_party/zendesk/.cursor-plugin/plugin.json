@@ -1,0 +1,41 @@
+{
+  "name": "zendesk",
+  "displayName": "Zendesk",
+  "version": "0.8.0",
+  "minClientVersions": {
+    "cursor": "3.19.0"
+  },
+  "description": "Work with Zendesk tickets.",
+  "author": {
+    "name": "Syncfusion"
+  },
+  "homepage": "https://www.usepylon.com/blog/customer-support-platforms-mcp",
+  "repository": "https://github.com/syncfusion/BoldCreate-Plugins",
+  "license": "MIT",
+  "logo": "assets/logo.png",
+  "keywords": [
+    "zendesk",
+    "mcp"
+  ],
+  "category": "productivity",
+  "tags": [
+    "productivity",
+    "mcp",
+    "http"
+  ],
+  "variables": {
+    "type": "object",
+    "properties": {
+      "ZENDESK_SUBDOMAIN": {
+        "type": "string",
+        "title": "Zendesk subdomain",
+        "description": "Zendesk subdomain.",
+        "x-sensitive": false
+      }
+    },
+    "required": [
+      "ZENDESK_SUBDOMAIN"
+    ]
+  },
+  "mcpServers": "./mcp.json"
+}

@@ -1,0 +1,23 @@
+{
+  "name": "salesforce",
+  "displayName": "Salesforce",
+  "version": "0.8.0",
+  "description": "Query and read Salesforce records.",
+  "author": {
+    "name": "Syncfusion"
+  },
+  "homepage": "https://www.librechat.ai/docs/mcp_servers/salesforce",
+  "repository": "https://github.com/syncfusion/BoldCreate-Plugins",
+  "license": "MIT",
+  "keywords": [
+    "salesforce",
+    "mcp"
+  ],
+  "icon": "./assets/logo.svg",
+  "mcpServers": {
+    "salesforce": {
+      "type": "http",
+      "url": "https://api.salesforce.com/platform/mcp/v1/platform/sobject-reads"
+    }
+  }
+}

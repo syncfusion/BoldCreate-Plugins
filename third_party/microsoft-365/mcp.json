@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "microsoft-365": {
+      "type": "http",
+      "url": "https://workiq.svc.cloud.microsoft/mcp",
+      "auth": {
+        "CLIENT_ID": "${MICROSOFT365_CLIENT_ID}",
+        "CLIENT_SECRET": "${MICROSOFT365_CLIENT_SECRET}"
+      }
+    }
+  }
+}

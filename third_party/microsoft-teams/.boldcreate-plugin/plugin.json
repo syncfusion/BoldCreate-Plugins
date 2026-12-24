@@ -1,0 +1,73 @@
+{
+  "$schema": "../../../schemas/boldcreate-plugin.schema.json",
+  "name": "microsoft-teams",
+  "displayName": "Microsoft Teams",
+  "version": "0.8.0",
+  "description": "Work with Teams chats, channels and messages.",
+  "author": {
+    "name": "Syncfusion"
+  },
+  "homepage": "https://github.com/microsoft/mcp",
+  "repository": "https://github.com/syncfusion/BoldCreate-Plugins",
+  "license": "MIT",
+  "logo": "assets/logo.svg",
+  "category": "productivity",
+  "keywords": [
+    "microsoft-teams",
+    "microsoft 365",
+    "mcp"
+  ],
+  "hostedBy": "vendor",
+  "docs": "https://github.com/microsoft/mcp",
+  "rollout": {
+    "phase": 2,
+    "wave": "B"
+  },
+  "supportedByGateway": true,
+  "variables": {
+    "MICROSOFT_TENANT_ID": {
+      "title": "Microsoft Entra tenant ID",
+      "description": "Microsoft Entra tenant ID.",
+      "required": true,
+      "secret": false
+    },
+    "MICROSOFT_CLIENT_ID": {
+      "title": "OAuth client ID",
+      "description": "OAuth client ID.",
+      "required": true,
+      "secret": false
+    },
+    "MICROSOFT_CLIENT_SECRET": {
+      "title": "OAuth client secret",
+      "description": "OAuth client secret.",
+      "required": true,
+      "secret": true
+    }
+  },
+  "components": {
+    "mcp": [
+      {
+        "name": "microsoft-teams",
+        "transport": "streamable-http",
+        "url": "https://agent365.svc.cloud.microsoft/agents/tenants/${MICROSOFT_TENANT_ID}/servers/mcp_TeamsServer",
+        "auth": {
+          "type": "oauth",
+          "alternatives": [],
+          "oauthClient": {
+            "clientId": "${MICROSOFT_CLIENT_ID}",
+            "clientSecret": "${MICROSOFT_CLIENT_SECRET}"
+          }
+        }
+      }
+    ],
+    "skills": [],
+    "rules": [],
+    "hooks": [],
+    "agents": [],
+    "commands": []
+  },
+  "endpointCheck": {
+    "lastLiveCheck": null,
+    "source": "vendor repository (microsoft/mcp), not live-tested"
+  }
+}
