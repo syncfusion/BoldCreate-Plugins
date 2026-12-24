@@ -50,7 +50,16 @@ The platform and SDK skill packs listed on [ai.syncfusion.com](https://ai.syncfu
 
 ## MCP plugins
 
+| `hubspot` | [HubSpot](third_party/hubspot/) | CRM | Read and update HubSpot CRM contacts, companies, deals and tickets. |
+| `microsoft-365` | [Microsoft 365](third_party/microsoft-365/) | Productivity | Work with mail, calendar, files and Teams content through Microsoft Work IQ. |
+| `microsoft-teams` | [Microsoft Teams](third_party/microsoft-teams/) | Productivity | Work with Teams chats, channels and messages. |
 | `name` | Plugin | Category | `description` (from marketplace) |
+| `outlook-calendar` | [Outlook Calendar](third_party/outlook-calendar/) | Productivity | Read and manage Outlook calendar events. |
+| `outlook-mail` | [Outlook Mail](third_party/outlook-mail/) | Productivity | Search, read and send Outlook email. |
+| `salesforce` | [Salesforce](third_party/salesforce/) | CRM | Query and read Salesforce records. |
+| `sharepoint-onedrive` | [SharePoint and OneDrive](third_party/sharepoint-onedrive/) | Productivity | Find and work with files in SharePoint and OneDrive. |
+| `shopify` | [Shopify Storefront](third_party/shopify/) | Productivity | Browse a Shopify store catalog and build carts. |
+| `zendesk` | [Zendesk](third_party/zendesk/) | Productivity | Work with Zendesk tickets. |
 |:-------|:-------|:---------|:-------------------------------------|
 | `amplitude` | [Amplitude](third_party/amplitude/) | Analytics | Use Amplitude like an expert - instrument analytics, discover product opportunities, analyze charts, create dashboards, manage experiments, and understand users and accounts. |
 | `android-management` | [Android Management](third_party/android-management/) | Devices | Manage enterprise Android devices, policies, and apps with the Android Management API. |

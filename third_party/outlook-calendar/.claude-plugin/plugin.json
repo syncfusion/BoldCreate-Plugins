@@ -1,0 +1,33 @@
+{
+  "name": "outlook-calendar",
+  "displayName": "Outlook Calendar",
+  "version": "0.8.0",
+  "description": "Read and manage Outlook calendar events.",
+  "author": {
+    "name": "Syncfusion"
+  },
+  "homepage": "https://github.com/microsoft/mcp",
+  "repository": "https://github.com/syncfusion/BoldCreate-Plugins",
+  "license": "MIT",
+  "keywords": [
+    "outlook-calendar",
+    "microsoft 365",
+    "mcp"
+  ],
+  "icon": "./assets/logo.svg",
+  "userConfig": {
+    "MICROSOFT_TENANT_ID": {
+      "type": "string",
+      "title": "Microsoft Entra tenant ID",
+      "description": "Microsoft Entra tenant ID.",
+      "required": true,
+      "sensitive": false
+    }
+  },
+  "mcpServers": {
+    "outlook-calendar": {
+      "type": "http",
+      "url": "https://agent365.svc.cloud.microsoft/agents/tenants/${user_config.MICROSOFT_TENANT_ID}/servers/mcp_CalendarTools"
+    }
+  }
+}

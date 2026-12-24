@@ -1,0 +1,56 @@
+{
+  "name": "outlook-calendar",
+  "displayName": "Outlook Calendar",
+  "version": "0.8.0",
+  "minClientVersions": {
+    "cursor": "3.19.0"
+  },
+  "description": "Read and manage Outlook calendar events.",
+  "author": {
+    "name": "Syncfusion"
+  },
+  "homepage": "https://github.com/microsoft/mcp",
+  "repository": "https://github.com/syncfusion/BoldCreate-Plugins",
+  "license": "MIT",
+  "logo": "assets/logo.svg",
+  "keywords": [
+    "outlook-calendar",
+    "microsoft 365",
+    "mcp"
+  ],
+  "category": "productivity",
+  "tags": [
+    "productivity",
+    "mcp",
+    "http"
+  ],
+  "variables": {
+    "type": "object",
+    "properties": {
+      "MICROSOFT_TENANT_ID": {
+        "type": "string",
+        "title": "Microsoft Entra tenant ID",
+        "description": "Microsoft Entra tenant ID.",
+        "x-sensitive": false
+      },
+      "MICROSOFT_CLIENT_ID": {
+        "type": "string",
+        "title": "OAuth client ID",
+        "description": "OAuth client ID.",
+        "x-sensitive": false
+      },
+      "MICROSOFT_CLIENT_SECRET": {
+        "type": "string",
+        "title": "OAuth client secret",
+        "description": "OAuth client secret.",
+        "x-sensitive": true
+      }
+    },
+    "required": [
+      "MICROSOFT_TENANT_ID",
+      "MICROSOFT_CLIENT_ID",
+      "MICROSOFT_CLIENT_SECRET"
+    ]
+  },
+  "mcpServers": "./mcp.json"
+}

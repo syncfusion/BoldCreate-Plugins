@@ -1,0 +1,64 @@
+{
+  "$schema": "../../../schemas/boldcreate-plugin.schema.json",
+  "name": "salesforce",
+  "displayName": "Salesforce",
+  "version": "0.8.0",
+  "description": "Query and read Salesforce records.",
+  "author": {
+    "name": "Syncfusion"
+  },
+  "homepage": "https://www.librechat.ai/docs/mcp_servers/salesforce",
+  "repository": "https://github.com/syncfusion/BoldCreate-Plugins",
+  "license": "MIT",
+  "logo": "assets/logo.svg",
+  "category": "crm",
+  "keywords": [
+    "salesforce",
+    "mcp"
+  ],
+  "hostedBy": "vendor",
+  "stage": "ga",
+  "docs": "https://www.librechat.ai/docs/mcp_servers/salesforce",
+  "rollout": {
+    "phase": 2,
+    "wave": "B"
+  },
+  "supportedByGateway": true,
+  "variables": {
+    "SALESFORCE_CLIENT_ID": {
+      "title": "OAuth client ID",
+      "description": "OAuth client ID.",
+      "required": true,
+      "secret": false
+    }
+  },
+  "components": {
+    "mcp": [
+      {
+        "name": "salesforce",
+        "transport": "streamable-http",
+        "url": "https://api.salesforce.com/platform/mcp/v1/platform/sobject-reads",
+        "auth": {
+          "type": "oauth",
+          "alternatives": [],
+          "oauthClient": {
+            "clientId": "${SALESFORCE_CLIENT_ID}"
+          },
+          "scopes": [
+            "mcp_api",
+            "refresh_token"
+          ]
+        }
+      }
+    ],
+    "skills": [],
+    "rules": [],
+    "hooks": [],
+    "agents": [],
+    "commands": []
+  },
+  "endpointCheck": {
+    "lastLiveCheck": null,
+    "source": "web research, not live-tested"
+  }
+}

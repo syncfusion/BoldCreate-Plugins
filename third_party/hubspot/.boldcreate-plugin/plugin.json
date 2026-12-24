@@ -1,0 +1,67 @@
+{
+  "$schema": "../../../schemas/boldcreate-plugin.schema.json",
+  "name": "hubspot",
+  "displayName": "HubSpot",
+  "version": "0.8.0",
+  "description": "Read and update HubSpot CRM contacts, companies, deals and tickets.",
+  "author": {
+    "name": "Syncfusion"
+  },
+  "homepage": "https://developers.hubspot.com/mcp",
+  "repository": "https://github.com/syncfusion/BoldCreate-Plugins",
+  "license": "MIT",
+  "logo": "assets/logo.png",
+  "category": "crm",
+  "keywords": [
+    "hubspot",
+    "mcp"
+  ],
+  "hostedBy": "vendor",
+  "stage": "ga",
+  "docs": "https://developers.hubspot.com/mcp",
+  "rollout": {
+    "phase": 2,
+    "wave": "B"
+  },
+  "supportedByGateway": true,
+  "variables": {
+    "HUBSPOT_CLIENT_ID": {
+      "title": "OAuth client ID",
+      "description": "OAuth client ID.",
+      "required": true,
+      "secret": false
+    },
+    "HUBSPOT_CLIENT_SECRET": {
+      "title": "OAuth client secret",
+      "description": "OAuth client secret.",
+      "required": true,
+      "secret": true
+    }
+  },
+  "components": {
+    "mcp": [
+      {
+        "name": "hubspot",
+        "transport": "streamable-http",
+        "url": "https://mcp.hubspot.com",
+        "auth": {
+          "type": "oauth",
+          "alternatives": [],
+          "oauthClient": {
+            "clientId": "${HUBSPOT_CLIENT_ID}",
+            "clientSecret": "${HUBSPOT_CLIENT_SECRET}"
+          }
+        }
+      }
+    ],
+    "skills": [],
+    "rules": [],
+    "hooks": [],
+    "agents": [],
+    "commands": []
+  },
+  "endpointCheck": {
+    "lastLiveCheck": null,
+    "source": "web research, not live-tested"
+  }
+}

@@ -278,6 +278,11 @@
       "description": "Search across Gmail, Drive, Calendar, and other Google Workspace content in one place."
     },
     {
+      "name": "hubspot",
+      "source": "./third_party/hubspot",
+      "description": "Read and update HubSpot CRM contacts, companies, deals and tickets."
+    },
+    {
       "name": "huggingface",
       "source": "./third_party/huggingface",
       "description": "Connect your AI assistant to the Hugging Face Hub: search and explore models, datasets, Spaces, and papers."
@@ -303,9 +308,19 @@
       "description": "Access MDN's search, documentation, and browser compatibility data (experimental MCP server)."
     },
     {
+      "name": "microsoft-365",
+      "source": "./third_party/microsoft-365",
+      "description": "Work with mail, calendar, files and Teams content through Microsoft Work IQ."
+    },
+    {
       "name": "microsoft-learn",
       "source": "./third_party/microsoft-learn",
       "description": "Search official Microsoft docs and code samples for .NET, Azure, MAUI, and more."
+    },
+    {
+      "name": "microsoft-teams",
+      "source": "./third_party/microsoft-teams",
+      "description": "Work with Teams chats, channels and messages."
     },
     {
       "name": "mixpanel",
@@ -328,6 +343,16 @@
       "description": "Give AI agents direct access to OneSignal's customer engagement platform: explore users, segments, messages, templates and analytics, and manage messaging across push, email, SMS and in-app."
     },
     {
+      "name": "outlook-calendar",
+      "source": "./third_party/outlook-calendar",
+      "description": "Read and manage Outlook calendar events."
+    },
+    {
+      "name": "outlook-mail",
+      "source": "./third_party/outlook-mail",
+      "description": "Search, read and send Outlook email."
+    },
+    {
       "name": "posthog",
       "source": "./third_party/posthog",
       "description": "Work with PostHog from chat: query product analytics and run SQL, manage feature flags and experiments, triage error tracking issues, and review session replays, surveys, and dashboards."
@@ -348,6 +373,11 @@
       "description": "Roboflow computer vision skills and MCP tools for datasets, annotation, training, workflows, inference, and deployment."
     },
     {
+      "name": "salesforce",
+      "source": "./third_party/salesforce",
+      "description": "Query and read Salesforce records."
+    },
+    {
       "name": "sdlc-toolkit",
       "source": "./sdlc-toolkit",
       "description": "Skills, reviewer agents and rules that take any project from idea to release: specs, test-first builds, two-axis code review and pull requests."
@@ -356,6 +386,16 @@
       "name": "sentry",
       "source": "./third_party/sentry",
       "description": "Investigate Sentry errors, stack traces, and issues for a project."
+    },
+    {
+      "name": "sharepoint-onedrive",
+      "source": "./third_party/sharepoint-onedrive",
+      "description": "Find and work with files in SharePoint and OneDrive."
+    },
+    {
+      "name": "shopify",
+      "source": "./third_party/shopify",
+      "description": "Browse a Shopify store catalog and build carts."
     },
     {
       "name": "stripe",
@@ -511,6 +551,11 @@
       "name": "vercel",
       "source": "./third_party/vercel",
       "description": "Inspect Vercel projects, deployments, and build logs, and search Vercel docs."
+    },
+    {
+      "name": "zendesk",
+      "source": "./third_party/zendesk",
+      "description": "Work with Zendesk tickets."
     }
   ]
 }
