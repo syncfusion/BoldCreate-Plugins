@@ -1,0 +1,57 @@
+{
+  "$schema": "../../../schemas/boldcreate-plugin.schema.json",
+  "name": "zendesk",
+  "displayName": "Zendesk",
+  "version": "0.8.0",
+  "description": "Work with Zendesk tickets.",
+  "author": {
+    "name": "Syncfusion"
+  },
+  "homepage": "https://www.usepylon.com/blog/customer-support-platforms-mcp",
+  "repository": "https://github.com/syncfusion/BoldCreate-Plugins",
+  "license": "MIT",
+  "logo": "assets/logo.png",
+  "category": "productivity",
+  "keywords": [
+    "zendesk",
+    "mcp"
+  ],
+  "hostedBy": "vendor",
+  "stage": "early-access",
+  "docs": "https://www.usepylon.com/blog/customer-support-platforms-mcp",
+  "rollout": {
+    "phase": 2,
+    "wave": "B"
+  },
+  "supportedByGateway": true,
+  "variables": {
+    "ZENDESK_SUBDOMAIN": {
+      "title": "Zendesk subdomain",
+      "description": "Zendesk subdomain.",
+      "required": true,
+      "secret": false
+    }
+  },
+  "components": {
+    "mcp": [
+      {
+        "name": "zendesk",
+        "transport": "streamable-http",
+        "url": "https://${ZENDESK_SUBDOMAIN}.zendesk.com/mcp",
+        "auth": {
+          "type": "oauth",
+          "alternatives": []
+        }
+      }
+    ],
+    "skills": [],
+    "rules": [],
+    "hooks": [],
+    "agents": [],
+    "commands": []
+  },
+  "endpointCheck": {
+    "lastLiveCheck": null,
+    "source": "web research, not live-tested"
+  }
+}

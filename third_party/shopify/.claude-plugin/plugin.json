@@ -1,0 +1,32 @@
+{
+  "name": "shopify",
+  "displayName": "Shopify Storefront",
+  "version": "0.8.0",
+  "description": "Browse a Shopify store catalog and build carts.",
+  "author": {
+    "name": "Syncfusion"
+  },
+  "homepage": "https://anry.io/blog/shopify-mcp",
+  "repository": "https://github.com/syncfusion/BoldCreate-Plugins",
+  "license": "MIT",
+  "keywords": [
+    "shopify",
+    "mcp"
+  ],
+  "icon": "./assets/logo.png",
+  "userConfig": {
+    "SHOPIFY_STORE_DOMAIN": {
+      "type": "string",
+      "title": "Store domain, such as example.myshopify.com",
+      "description": "Store domain, such as example.myshopify.com.",
+      "required": true,
+      "sensitive": false
+    }
+  },
+  "mcpServers": {
+    "shopify": {
+      "type": "http",
+      "url": "https://${user_config.SHOPIFY_STORE_DOMAIN}/api/ucp/mcp"
+    }
+  }
+}

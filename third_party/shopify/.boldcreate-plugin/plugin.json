@@ -1,0 +1,56 @@
+{
+  "$schema": "../../../schemas/boldcreate-plugin.schema.json",
+  "name": "shopify",
+  "displayName": "Shopify Storefront",
+  "version": "0.8.0",
+  "description": "Browse a Shopify store catalog and build carts.",
+  "author": {
+    "name": "Syncfusion"
+  },
+  "homepage": "https://anry.io/blog/shopify-mcp",
+  "repository": "https://github.com/syncfusion/BoldCreate-Plugins",
+  "license": "MIT",
+  "logo": "assets/logo.png",
+  "category": "productivity",
+  "keywords": [
+    "shopify",
+    "mcp"
+  ],
+  "hostedBy": "vendor",
+  "docs": "https://anry.io/blog/shopify-mcp",
+  "rollout": {
+    "phase": 2,
+    "wave": "A"
+  },
+  "supportedByGateway": true,
+  "variables": {
+    "SHOPIFY_STORE_DOMAIN": {
+      "title": "Store domain, such as example.myshopify.com",
+      "description": "Store domain, such as example.myshopify.com.",
+      "required": true,
+      "secret": false
+    }
+  },
+  "components": {
+    "mcp": [
+      {
+        "name": "shopify",
+        "transport": "streamable-http",
+        "url": "https://${SHOPIFY_STORE_DOMAIN}/api/ucp/mcp",
+        "auth": {
+          "type": "none",
+          "alternatives": []
+        }
+      }
+    ],
+    "skills": [],
+    "rules": [],
+    "hooks": [],
+    "agents": [],
+    "commands": []
+  },
+  "endpointCheck": {
+    "lastLiveCheck": null,
+    "source": "web research, not live-tested"
+  }
+}

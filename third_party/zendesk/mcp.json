@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "zendesk": {
+      "type": "http",
+      "url": "https://${ZENDESK_SUBDOMAIN}.zendesk.com/mcp"
+    }
+  }
+}

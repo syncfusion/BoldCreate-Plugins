@@ -1,0 +1,48 @@
+{
+  "name": "hubspot",
+  "displayName": "HubSpot",
+  "version": "0.8.0",
+  "minClientVersions": {
+    "cursor": "3.19.0"
+  },
+  "description": "Read and update HubSpot CRM contacts, companies, deals and tickets.",
+  "author": {
+    "name": "Syncfusion"
+  },
+  "homepage": "https://developers.hubspot.com/mcp",
+  "repository": "https://github.com/syncfusion/BoldCreate-Plugins",
+  "license": "MIT",
+  "logo": "assets/logo.png",
+  "keywords": [
+    "hubspot",
+    "mcp"
+  ],
+  "category": "crm",
+  "tags": [
+    "crm",
+    "mcp",
+    "http"
+  ],
+  "variables": {
+    "type": "object",
+    "properties": {
+      "HUBSPOT_CLIENT_ID": {
+        "type": "string",
+        "title": "OAuth client ID",
+        "description": "OAuth client ID.",
+        "x-sensitive": false
+      },
+      "HUBSPOT_CLIENT_SECRET": {
+        "type": "string",
+        "title": "OAuth client secret",
+        "description": "OAuth client secret.",
+        "x-sensitive": true
+      }
+    },
+    "required": [
+      "HUBSPOT_CLIENT_ID",
+      "HUBSPOT_CLIENT_SECRET"
+    ]
+  },
+  "mcpServers": "./mcp.json"
+}

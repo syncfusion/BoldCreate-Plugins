@@ -1,0 +1,23 @@
+{
+  "name": "hubspot",
+  "displayName": "HubSpot",
+  "version": "0.8.0",
+  "description": "Read and update HubSpot CRM contacts, companies, deals and tickets.",
+  "author": {
+    "name": "Syncfusion"
+  },
+  "homepage": "https://developers.hubspot.com/mcp",
+  "repository": "https://github.com/syncfusion/BoldCreate-Plugins",
+  "license": "MIT",
+  "keywords": [
+    "hubspot",
+    "mcp"
+  ],
+  "icon": "./assets/logo.png",
+  "mcpServers": {
+    "hubspot": {
+      "type": "http",
+      "url": "https://mcp.hubspot.com"
+    }
+  }
+}

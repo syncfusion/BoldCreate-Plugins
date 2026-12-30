@@ -1,0 +1,41 @@
+{
+  "name": "salesforce",
+  "displayName": "Salesforce",
+  "version": "0.8.0",
+  "minClientVersions": {
+    "cursor": "3.19.0"
+  },
+  "description": "Query and read Salesforce records.",
+  "author": {
+    "name": "Syncfusion"
+  },
+  "homepage": "https://www.librechat.ai/docs/mcp_servers/salesforce",
+  "repository": "https://github.com/syncfusion/BoldCreate-Plugins",
+  "license": "MIT",
+  "logo": "assets/logo.svg",
+  "keywords": [
+    "salesforce",
+    "mcp"
+  ],
+  "category": "crm",
+  "tags": [
+    "crm",
+    "mcp",
+    "http"
+  ],
+  "variables": {
+    "type": "object",
+    "properties": {
+      "SALESFORCE_CLIENT_ID": {
+        "type": "string",
+        "title": "OAuth client ID",
+        "description": "OAuth client ID.",
+        "x-sensitive": false
+      }
+    },
+    "required": [
+      "SALESFORCE_CLIENT_ID"
+    ]
+  },
+  "mcpServers": "./mcp.json"
+}

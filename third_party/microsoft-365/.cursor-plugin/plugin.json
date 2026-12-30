@@ -1,0 +1,48 @@
+{
+  "name": "microsoft-365",
+  "displayName": "Microsoft 365",
+  "version": "0.8.0",
+  "minClientVersions": {
+    "cursor": "3.19.0"
+  },
+  "description": "Work with mail, calendar, files and Teams content through Microsoft Work IQ.",
+  "author": {
+    "name": "Syncfusion"
+  },
+  "homepage": "https://docs.arcade.dev/en/operate/governance/remote-mcp-servers/microsoft-work-iq",
+  "repository": "https://github.com/syncfusion/BoldCreate-Plugins",
+  "license": "MIT",
+  "logo": "assets/logo.png",
+  "keywords": [
+    "microsoft-365",
+    "mcp"
+  ],
+  "category": "productivity",
+  "tags": [
+    "productivity",
+    "mcp",
+    "http"
+  ],
+  "variables": {
+    "type": "object",
+    "properties": {
+      "MICROSOFT365_CLIENT_ID": {
+        "type": "string",
+        "title": "OAuth client ID",
+        "description": "OAuth client ID.",
+        "x-sensitive": false
+      },
+      "MICROSOFT365_CLIENT_SECRET": {
+        "type": "string",
+        "title": "OAuth client secret",
+        "description": "OAuth client secret.",
+        "x-sensitive": true
+      }
+    },
+    "required": [
+      "MICROSOFT365_CLIENT_ID",
+      "MICROSOFT365_CLIENT_SECRET"
+    ]
+  },
+  "mcpServers": "./mcp.json"
+}
