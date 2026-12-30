@@ -27,12 +27,6 @@
   "variables": {
     "type": "object",
     "properties": {
-      "MICROSOFT_TENANT_ID": {
-        "type": "string",
-        "title": "Microsoft Entra tenant ID",
-        "description": "Microsoft Entra tenant ID.",
-        "x-sensitive": false
-      },
       "MICROSOFT_CLIENT_ID": {
         "type": "string",
         "title": "OAuth client ID",
@@ -47,7 +41,6 @@
       }
     },
     "required": [
-      "MICROSOFT_TENANT_ID",
       "MICROSOFT_CLIENT_ID",
       "MICROSOFT_CLIENT_SECRET"
     ]

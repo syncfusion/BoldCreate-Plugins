@@ -25,12 +25,6 @@
   },
   "supportedByGateway": true,
   "variables": {
-    "MICROSOFT_TENANT_ID": {
-      "title": "Microsoft Entra tenant ID",
-      "description": "Microsoft Entra tenant ID.",
-      "required": true,
-      "secret": false
-    },
     "MICROSOFT_CLIENT_ID": {
       "title": "OAuth client ID",
       "description": "OAuth client ID.",
@@ -49,7 +43,7 @@
       {
         "name": "microsoft-teams",
         "transport": "streamable-http",
-        "url": "https://agent365.svc.cloud.microsoft/agents/tenants/${MICROSOFT_TENANT_ID}/servers/mcp_TeamsServer",
+        "url": "https://agent365.svc.cloud.microsoft/agents/servers/mcp_TeamsServer",
         "auth": {
           "type": "oauth",
           "alternatives": [],

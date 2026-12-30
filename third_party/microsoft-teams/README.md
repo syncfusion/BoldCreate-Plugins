@@ -4,7 +4,7 @@ Work with Teams chats, channels and messages.
 
 ## Setup
 
-Enter your tenant ID and the client ID and secret of an Entra app registration. Required permissions, licensing and third-party client access are not yet confirmed.
+Enter the client ID and secret of an Entra app registration. Required permissions, licensing and third-party client access are not yet confirmed.
 
 Not tested against a live account.
 

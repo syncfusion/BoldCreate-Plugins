@@ -15,19 +15,10 @@
     "mcp"
   ],
   "icon": "./assets/logo.svg",
-  "userConfig": {
-    "MICROSOFT_TENANT_ID": {
-      "type": "string",
-      "title": "Microsoft Entra tenant ID",
-      "description": "Microsoft Entra tenant ID.",
-      "required": true,
-      "sensitive": false
-    }
-  },
   "mcpServers": {
     "sharepoint-onedrive": {
       "type": "http",
-      "url": "https://agent365.svc.cloud.microsoft/agents/tenants/${user_config.MICROSOFT_TENANT_ID}/servers/mcp_ODSPRemoteServer"
+      "url": "https://agent365.svc.cloud.microsoft/agents/servers/mcp_ODSPRemoteServer"
     }
   }
 }
